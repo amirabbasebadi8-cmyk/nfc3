@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>کارت ویزیت دیجیتال</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --name: "امیرعباس عبادی"; --title: "سمت یا حرفه شما"; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html,body { height:100%; font-family:'Vazirmatn',sans-serif; background:#0E1210; color:#ECE7DD; overflow-x:hidden; }
+body {
+ display:flex; align-items:center; justify-content:center; min-height:100vh; padding:28px 18px;
+ background:radial-gradient(circle at 15% 10%,rgba(154,197,111,.10),transparent 55%),radial-gradient(circle at 85% 90%,rgba(154,197,111,.08),transparent 50%),#0E1210;
+}
+.card { width:100%; max-width:380px; position:relative; }
+.plate {
+ position:relative; border-radius:22px; padding:2px;
+ background:linear-gradient(135deg,#9AC56F 0%,#3E4A36 35%,#1B211A 60%,#9AC56F 100%);
+ box-shadow:0 30px 60px -20px rgba(0,0,0,.7); animation:sheen 6s ease-in-out infinite;
+}
+@keyframes sheen { 0%,100%{filter:brightness(1)} 50%{filter:brightness(1.08)} }
+.inner {
+ background:#12160F;
+ background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.015) 0,rgba(255,255,255,.015) 1px,transparent 1px,transparent 8px);
+ border-radius:20px; padding:40px 30px 32px; text-align:center;
+}
+.mark { width:46px;height:46px;margin:0 auto 22px;border:1.5px solid #9AC56F;border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative; }
+.mark::before { content:"";position:absolute;inset:6px;border:1px solid rgba(154,197,111,.4);border-radius:50%; }
+.mark span { font-weight:700;font-size:15px;color:#9AC56F; }
+.eyebrow { font-size:11px;letter-spacing:3px;color:#7C8C72;text-transform:uppercase;margin-bottom:14px;font-weight:500; }
+h1 { font-size:26px;font-weight:700;color:#F5F2E9;margin-bottom:6px; }
+h1::after { content:var(--name); }
+.role { font-size:14px;font-weight:400;color:#9AC56F;margin-bottom:30px; }
+.role::after { content:var(--title); }
+.divider { width:36px;height:1px;background:#3A4432;margin:0 auto 28px; }
+.links { display:flex;flex-direction:column;gap:10px; }
+.link {
+ display:flex;align-items:center;gap:14px;padding:14px 16px;background:rgba(255,255,255,.03);
+ border:1px solid rgba(154,197,111,.15);border-radius:13px;text-decoration:none;color:#ECE7DD;
+ transition:background .2s,border-color .2s,transform .15s;text-align:right;
+}
+.link:active { transform:scale(.98); }
+.link:hover { background:rgba(154,197,111,.08);border-color:rgba(154,197,111,.45); }
+.icon { flex-shrink:0;width:34px;height:34px;border-radius:9px;background:rgba(154,197,111,.12);display:flex;align-items:center;justify-content:center; }
+.icon svg { width:17px;height:17px;stroke:#9AC56F; }
+.text { display:flex;flex-direction:column;gap:1px;min-width:0; }
+.label { font-size:10.5px;color:#7C8C72;letter-spacing:.5px; }
+.value { font-size:14.5px;color:#F5F2E9;font-weight:500;direction:ltr;text-align:right;unicode-bidi:plaintext;overflow:hidden;text-overflow:ellipsis;white-space:nowrap; }
+.save { display:block;margin-top:24px;text-align:center;font-size:12.5px;color:#6E7A65;text-decoration:underline;text-underline-offset:3px; }
+footer { text-align:center;margin-top:18px;font-size:10px;letter-spacing:2px;color:#3E4A36;text-transform:uppercase; }
+@media (prefers-reduced-motion:reduce) { .plate{animation:none;} }
+</style>
+</head>
+<body>
+<div class="card">
+<div class="plate"><div class="inner">
+<div class="mark"><span>ع</span></div>
+<div class="eyebrow">کارت ویزیت دیجیتال</div>
+<h1></h1>
+<div class="role"></div>
+<div class="divider"></div>
+<div class="links">
+<a class="link" href="tel:+989112876674">
+<span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+<span class="text"><span class="label">موبایل</span><span class="value">0911 287 6674</span></span></a>
+<a class="link" href="https://t.me/amirabbasebadi" target="_blank" rel="noopener">
+<span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></span>
+<span class="text"><span class="label">تلگرام</span><span class="value">@amirabbasebadi</span></span></a>
+<a class="link" href="https://instagram.com/amiirabbasebadi" target="_blank" rel="noopener">
+<span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></svg></span>
+<span class="text"><span class="label">اینستاگرام</span><span class="value">@amiirabbasebadi</span></span></a>
+</div>
+<a class="save" href="contact.vcf" download>ذخیره در مخاطبین</a>
+</div></div>
+<footer>NFC · Digital Card</footer>
+</div>
+</body>
+</html>
